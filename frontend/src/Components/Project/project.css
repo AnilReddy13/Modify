@@ -1,0 +1,100 @@
+.p-container{
+   display: flex;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f56fab;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.project-section{
+  display: flex;
+    width: 90%;
+    height: 90%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    background: #fff;
+}
+.project-sidebar{
+  width: 260px;
+  background: black;
+  color: #fff;
+  padding: 20px;
+}
+.project-sidebar-title{
+ font-size: 22px;
+ margin-bottom: 20px;
+ display: flex;
+ align-items: center;
+ color: #eee8e8;
+}
+.project-sidebar-menu{
+    list-style: none;
+    padding: 10px;
+    gap: 10px;
+    cursor: pointer;
+}
+.project-sidebar-menu li{
+   margin: 10px;
+   font-size: 18px;
+   gap: 10px;
+   transition: color 0.3s;
+}
+.project-sidebar-menu li:hover{
+  
+   color: #e6298b;
+}
+.projects{
+    padding: 20px;
+}
+h2{
+    margin-bottom: 15px;
+}
+.form {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form input, .form textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250%;
+}
+
+.form button {
+    padding: 8px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    width: 150px;
+}
+.form button:hover {
+    background-color: #0056b3;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: start;
+}
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: start;
+}
+.delete-btn {
+    background-color: #dc3545;
+    border: none;
+    padding: 6px 12px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.delete-btn:hover {
+    background-color: #a71d2a;
+}

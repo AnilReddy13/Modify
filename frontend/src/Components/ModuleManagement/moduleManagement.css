@@ -1,0 +1,106 @@
+.module-man-container{
+   display: flex;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: aquamarine;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.module-man-section{
+  display: flex;
+    background: #fff;
+    width: 90%;
+    height: 90%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.module-man-sidebar{
+  width: 260px;
+  background: black;
+  color: #fff;
+  padding: 20px;
+}
+.module-man-sidebar-title{
+ margin-bottom: 20px;
+ display: flex;
+ align-items: center;
+color: #ccc;
+}
+.module-man-sidebar-title h2{
+    color: #e92c2c;
+}
+.module-man-sidebar-menu{
+  list-style: none;
+  padding: 10px;
+  cursor: pointer;
+}
+.module-man-sidebar-menu li{
+  margin: 10px;
+  gap: 8px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+.module-man-sidebar-menu li:hover{
+  color: rgb(69, 217, 24);
+}
+.modules{
+  padding: 20px;
+}
+h2{
+  margin-bottom: 15px;
+  font-size: 25px;
+  
+}
+p{
+    margin-bottom: 15px;
+}
+.form{
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.form select, .form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form button {
+  padding: 8px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background-color: #0056b3;
+}
+
+
+table {
+    width: 330%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+.delete-btn {
+    background-color: #dc3545;
+    border: none;
+    padding: 6px 12px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.delete-btn:hover {
+    background-color: #a71d2a;
+}

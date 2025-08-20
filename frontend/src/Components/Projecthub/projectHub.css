@@ -1,0 +1,143 @@
+
+.projecthub-container {
+  display: flex;
+  height: 100vh;
+  background-color: #f9f9f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.projecthub-section{
+  display: flex;
+    width: 90%;
+    height: 90%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    background: #fff;
+    margin: 20px;
+}
+
+.sidebar-line {
+  width: 260px;
+  background-color: #1f2937; 
+  color: white;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #ddd;
+  height: 100%;
+  border-radius: 15px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+.sidebar-menu li {
+  padding: 12px 15px;
+  margin: 6px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-menu li:hover {
+  background-color: #374151;
+}
+
+.sidebar-menu .active {
+  background-color: #2563eb; 
+  color: white;
+  font-weight: bold;
+}
+
+
+.project-sec-details {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.project-sec-details h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.project-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.project-table th,
+.project-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 15px;
+}
+
+.project-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #374151;
+}
+
+.project-table td {
+  color: #4b5563;
+}
+
+
+.status-open {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.status-closed {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.status-completed {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.action-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  background-color: #b91c1c;
+}

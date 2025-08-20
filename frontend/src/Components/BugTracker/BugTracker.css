@@ -1,0 +1,168 @@
+.bug-container{
+   display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: rgb(214, 60, 232);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.bug-section{
+  display: flex;
+    background: #fff;
+    width: 90%;
+    height: 90%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.bug-sidebar{
+  width: 250px;
+  background: black;
+  color: #fff;
+  padding: 20px;
+}
+.bug-sidebar-title{
+ font-size: 22px;
+ margin-bottom: 20px;
+ display: flex;
+ align-items: center;
+ color: #24d0b3;
+}
+.bug-sidebar-menu{
+  list-style: none;
+  padding: 10px;
+  cursor: pointer;
+}
+.bug-sidebar-menu li{
+  font-size: 18px;
+  margin: 10px;
+  gap: 10px;
+  transition: color 0.3s;
+}
+.bug-sidebar-menu li:hover{
+  color: #c50a6afb;
+}
+ h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
+
+
+.bug-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  
+}
+
+.bug-form h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.bug-form select,
+.bug-form textarea,
+.bug-form button {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.bug-form textarea {
+  resize: none;
+  height: 100px;
+}
+
+.bug-form button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 150px;
+}
+
+.bug-form button:hover {
+  background: #0056b3;
+}
+
+
+.bug-list {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.bug-list table {
+  width: 180%;
+  border-collapse: collapse;
+}
+
+.bug-list th,
+.bug-list td {
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.bug-list th {
+  background: #f3f3f3;
+  font-weight: bold;
+}
+
+.bug-list tr:hover {
+  background: #fafafa;
+}
+
+
+.status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.open {
+  background: #e6f7ec;
+  color: #28a745;
+}
+
+.status.closed {
+  background: #fdeaea;
+  color: #dc3545;
+}
+
+.status.completed {
+  background: #e7f0ff;
+  color: #007bff;
+}
+
+
+.complete-btn {
+  background: #007bff;
+  color: #fff;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.complete-btn:hover {
+  background: #0056b3;
+}

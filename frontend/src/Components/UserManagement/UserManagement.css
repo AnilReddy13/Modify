@@ -1,0 +1,158 @@
+
+.userman-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #90aef5;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.userman-section{
+  display: flex;
+    background: #fff;
+    width: 90%;
+    height: 90%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.userman-sidebar {
+  width: 250px;
+  background: #5e90d6;
+  color: white;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.userman-sidebar h2{
+  color: #27e60a;
+  font-size: 25px;
+}
+.company-name {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.menu {
+  list-style: none;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.menu li {
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+
+.menu li:hover {
+  color: #ec0707;
+  font-size: 16px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: white;
+  min-height: 100vh;
+}
+
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.add-user-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-direction: row;
+  margin: 10px;
+  flex-wrap: wrap;
+  
+}
+.add-user-form label{
+    width: 45%;
+}
+.add-user-form input,
+.add-user-form select {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin-left: 10px;
+  margin-right: 10px;
+  width: 400px;
+  height: 45px;
+}
+.add-user-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 120px;
+}
+
+.add-user-form button:hover {
+  background: #1e40af;
+}
+
+
+.user-list {
+   
+    margin-top: 15px;
+}
+.user-search{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px;
+}
+h3{
+    font-size: 22px;
+}
+.search-box {
+  margin-bottom: 10px;
+  padding: 6px;
+  width: 150px;
+  border-radius: 6px;
+}
+
+
+.user-list table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.role-badge {
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.role-badge.developer {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.role-badge.tester {
+  background: #dcfce7;
+  color: #166534;
+}

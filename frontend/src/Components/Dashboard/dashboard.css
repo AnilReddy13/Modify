@@ -1,0 +1,115 @@
+.dashboard-container{
+  display: flex;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e11d48;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.dashboard-card{
+    display: flex;
+    background: #fff;
+    width: 90%;
+    height: 90%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.dash-sidebar{
+  width: 240px;
+  background: #1e293b;
+  color: #fff;
+  padding: 20px;
+}
+.dash-sidebar-title{
+ font-size: 22px;
+ margin-bottom: 20px;
+ display: flex;
+ align-items: center;
+ color: #f3ecec;
+}
+
+.dash-sidebar-menu{
+ list-style: none;
+ padding: 0;
+}
+.dash-sidebar-menu li {
+    padding: 12px 0;
+    cursor: pointer;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+.dash-sidebar-menu li:hover {
+    color: #38bdf8;
+}
+.main-content{
+   flex: 1;
+   padding: 30px;
+   background: #f8fafc;
+   overflow: auto;
+}
+.main-title{
+    margin-bottom: 10px;
+}
+.sidebar-line{
+    color: 2px solid #444;
+    margin: 10px;
+}
+.dashboard-line{
+    color: 2px solid #444;
+    margin: 10px;
+}
+.welcome-text {
+    color: #444;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.cards{
+ display: flex;
+ gap: 40px;
+ height: 35%;
+}
+.card{
+ background: #fff;
+ padding: 20px;
+ border-radius: 12px;
+ text-align: center;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+ margin: 20px;
+ cursor: pointer;
+ transition: all  0.3s ease;
+ width: 280px;
+}
+.card:hover{
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+.card-icon-users {
+    color: #2563eb;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+.card-icon-bugs {
+     font-size: 35px;
+    color: #e11d48;
+    margin-bottom: 10px;
+}
+.card-icon-closed {
+     font-size: 35px;
+    color: #16a34a;
+    margin-bottom: 10px;
+}
+.card h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+}
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2563eb;
+}
